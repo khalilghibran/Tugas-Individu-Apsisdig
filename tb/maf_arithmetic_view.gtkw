@@ -1,0 +1,36 @@
+[*]
+[*] GTKWave Savefile for maf_arithmetic (Khalil Ghibran — 101032400220)
+[*] Displays reset_warm_start: 0 -> +4=4 -> +8=12 -> +12=24 -> +16=40 -> -4=36 -> +20=56
+[*]
+[dumpfile] "tb/waveform_maf_arithmetic.vcd"
+[timestart] 0
+[size] 1440 820
+[pos] -1 -1
+*-18.000000 400000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_maf_arithmetic.
+[sst_width] 240
+[signals_width] 270
+[sst_expanded] 1
+[sst_vpaned_height] 260
+@28
+tb_maf_arithmetic.dut.clk
+tb_maf_arithmetic.dut.rst_n
+@200
+-FSM Arithmetic Control
+@28
+tb_maf_arithmetic.dut.do_sub
+tb_maf_arithmetic.dut.do_add
+tb_maf_arithmetic.dut.op_en
+@200
+-Operands & Multiplexer (8-bit Unsigned)
+@24
+tb_maf_arithmetic.dut.oldest_sample[7:0]
+tb_maf_arithmetic.dut.new_sample[7:0]
+tb_maf_arithmetic.dut.selected_operand[7:0]
+@200
+-10-bit Running-Sum Accumulator
+@24
+tb_maf_arithmetic.dut.arith_result[9:0]
+tb_maf_arithmetic.dut.sum[9:0]
+[pattern_trace] 1
+[pattern_trace] 0

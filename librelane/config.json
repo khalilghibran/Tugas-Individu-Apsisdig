@@ -1,0 +1,15 @@
+{
+  "DESIGN_NAME": "maf_arithmetic",
+  "VERILOG_FILES": "dir::../src/maf_arithmetic.v",
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 40.0,
+  "FP_SIZING": "absolute",
+  "DIE_AREA": [0, 0, 110, 110],
+  "PDN_VOFFSET": 5,
+  "PDN_HOFFSET": 5,
+  "PDN_VWIDTH": 2,
+  "PDN_HWIDTH": 2,
+  "PDN_VPITCH": 30,
+  "PDN_HPITCH": 30,
+  "PDN_SKIPTRIM": true
+}

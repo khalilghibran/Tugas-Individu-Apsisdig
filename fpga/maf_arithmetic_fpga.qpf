@@ -1,0 +1,4 @@
+QUARTUS_VERSION = "24.1"
+DATE = "14:05:00  December 31, 2026"
+
+PROJECT_REVISION = "maf_arithmetic_fpga"
